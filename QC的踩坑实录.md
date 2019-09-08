@@ -16,6 +16,7 @@ brew install opencv
 brew install boost
 ```
 安装boost库。
+
 Finally, 打开CLion打开代码开心地玩耍！
 
 ## Jetson Nano（大概的？）流程？
