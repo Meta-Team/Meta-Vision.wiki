@@ -1,5 +1,5 @@
-#QC的踩坑实录
-##在Mac上打开代码
+# QC的踩坑实录
+## 在Mac上打开代码
 前置条件 安装homebrew
 打开Terminal，输入
 ```
@@ -18,8 +18,8 @@ brew install boost
 安装boost库。
 Finally, 打开CLion打开代码开心地玩耍！
 
-##Jetson Nano（大概的？）流程？
-###安装Cmake 3.1*
+## Jetson Nano（大概的？）流程？
+### 安装Cmake 3.1*
 在官网上下载Cmake3.1* 的Linux版本，tar.gz的那个
 解压到简单的目录中
 然后在terminal 中！
@@ -38,7 +38,7 @@ make -j 8
 ```
 sudo make install
 ```
-###安装boost库
+### 安装boost库
 ```
 sudo apt-get install libboost-all-dev
 sudo apt-get install aptitude
