@@ -54,3 +54,5 @@ mkdir build
 cd build
 cmake ..
 make
+
+看上去比较正常了。。。继续踩坑。。。
