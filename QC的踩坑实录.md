@@ -1,6 +1,7 @@
 # QC的踩坑实录
 ## 在Mac上打开代码
 前置条件 安装homebrew
+
 打开Terminal，输入
 ```
 brew install cmake
